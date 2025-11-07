@@ -1,0 +1,108 @@
+{
+  "summary": {
+    "total_files": 10,
+    "total_words": 1210,
+    "total_chars": 6220,
+    "avg_words_per_file": 121.0
+  },
+  "node_stats": {
+    "1": {
+      "files": 3,
+      "words": 363
+    },
+    "2": {
+      "files": 3,
+      "words": 363
+    },
+    "3": {
+      "files": 2,
+      "words": 242
+    },
+    "4": {
+      "files": 2,
+      "words": 242
+    }
+  },
+  "file_metrics": [
+    {
+      "filename": "jfk_10_node1.txt",
+      "node": 1,
+      "timestamp": "2025-11-07 14:01:56.814900",
+      "word_count": 121,
+      "char_count": 622,
+      "line_count": 9
+    },
+    {
+      "filename": "jfk_1_node1.txt",
+      "node": 1,
+      "timestamp": "2025-11-07 14:01:56.013525",
+      "word_count": 121,
+      "char_count": 622,
+      "line_count": 9
+    },
+    {
+      "filename": "jfk_2_node1.txt",
+      "node": 1,
+      "timestamp": "2025-11-07 14:01:57.616879",
+      "word_count": 121,
+      "char_count": 622,
+      "line_count": 9
+    },
+    {
+      "filename": "jfk_3_node2.txt",
+      "node": 2,
+      "timestamp": "2025-11-07 14:01:58.619618",
+      "word_count": 121,
+      "char_count": 622,
+      "line_count": 9
+    },
+    {
+      "filename": "jfk_4_node2.txt",
+      "node": 2,
+      "timestamp": "2025-11-07 14:01:59.222069",
+      "word_count": 121,
+      "char_count": 622,
+      "line_count": 9
+    },
+    {
+      "filename": "jfk_5_node2.txt",
+      "node": 2,
+      "timestamp": "2025-11-07 14:01:59.824224",
+      "word_count": 121,
+      "char_count": 622,
+      "line_count": 9
+    },
+    {
+      "filename": "jfk_6_node3.txt",
+      "node": 3,
+      "timestamp": "2025-11-07 14:02:00.426705",
+      "word_count": 121,
+      "char_count": 622,
+      "line_count": 9
+    },
+    {
+      "filename": "jfk_7_node3.txt",
+      "node": 3,
+      "timestamp": "2025-11-07 14:02:01.029059",
+      "word_count": 121,
+      "char_count": 622,
+      "line_count": 9
+    },
+    {
+      "filename": "jfk_8_node4.txt",
+      "node": 4,
+      "timestamp": "2025-11-07 14:02:01.931638",
+      "word_count": 121,
+      "char_count": 622,
+      "line_count": 9
+    },
+    {
+      "filename": "jfk_9_node4.txt",
+      "node": 4,
+      "timestamp": "2025-11-07 14:02:02.433172",
+      "word_count": 121,
+      "char_count": 622,
+      "line_count": 9
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+╔══════════════════════════════════════════════════════════════════╗
+║                                                                  ║
+║                    🚀 QUICK RUN GUIDE                            ║
+║              Hướng Dẫn Chạy Nhanh / Quick Start                  ║
+║                                                                  ║
+╚══════════════════════════════════════════════════════════════════╝
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🖥️  WINDOWS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Mở PowerShell và chạy:
+
+    .\CHAY_FULL_LAB.ps1
+
+Hoặc:
+
+    python scripts/simulate_transcription.py
+    python scripts/concatenate_transcripts.py
+    python scripts/analyze_metrics.py
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🍎 macOS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Mở Terminal và chạy:
+
+    chmod +x scripts/*.sh
+    python3 scripts/simulate_transcription.py
+    python3 scripts/concatenate_transcripts.py
+    python3 scripts/analyze_metrics.py
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🐧 LINUX
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Mở Terminal và chạy:
+
+    chmod +x scripts/*.sh
+    python3 scripts/simulate_transcription.py
+    python3 scripts/concatenate_transcripts.py
+    python3 scripts/analyze_metrics.py
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+✅ KẾT QUẢ MONG ĐỢI / EXPECTED OUTPUT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✓ 10 file transcript trong transcripts/
+✓ 1 file tổng hợp: combined_transcript.txt
+✓ 1 báo cáo JSON: metrics_report.json
+✓ Tổng số từ: 1,210 từ
+✓ Thời gian: ~7-10 giây
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+📖 ĐỌC THÊM / READ MORE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📄 HOW_TO_RUN.md          - Chi tiết cho từng OS
+📄 BAT_DAU_O_DAY.txt      - Hướng dẫn đầy đủ (Tiếng Việt)
+📄 TOM_TAT_KET_QUA.txt    - Tóm tắt kết quả
+📄 REFLECTION_ANSWERS.md  - Câu trả lời chuyên sâu
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

@@ -1,0 +1,184 @@
+Combined Whisper Transcription Results
+Generated: 2025-11-07 14:02:02.541506
+============================================================
+
+
+============================================================
+=== jfk_10_node1.txt ===
+============================================================
+
+And so, my fellow Americans, ask not what your country can do for you, ask what you can do for your country.
+
+My fellow citizens of the world, ask not what America will do for you, but what together we can do for the freedom of man.
+
+Finally, whether you are citizens of America or citizens of the world, ask of us here the same high standards of strength and sacrifice which we ask of you.
+
+With a good conscience our only sure reward, with history the final judge of our deeds, let us go forth to lead the land we love, asking His blessing and His help, but knowing that here on earth God's work must truly be our own.
+
+---
+Processed by: Node 1
+Source file: audio_samples\jfk_10.wav
+Timestamp: 2025-11-07 14:01:56.814900
+
+
+============================================================
+=== jfk_1_node1.txt ===
+============================================================
+
+And so, my fellow Americans, ask not what your country can do for you, ask what you can do for your country.
+
+My fellow citizens of the world, ask not what America will do for you, but what together we can do for the freedom of man.
+
+Finally, whether you are citizens of America or citizens of the world, ask of us here the same high standards of strength and sacrifice which we ask of you.
+
+With a good conscience our only sure reward, with history the final judge of our deeds, let us go forth to lead the land we love, asking His blessing and His help, but knowing that here on earth God's work must truly be our own.
+
+---
+Processed by: Node 1
+Source file: audio_samples\jfk_1.wav
+Timestamp: 2025-11-07 14:01:56.013525
+
+
+============================================================
+=== jfk_2_node1.txt ===
+============================================================
+
+And so, my fellow Americans, ask not what your country can do for you, ask what you can do for your country.
+
+My fellow citizens of the world, ask not what America will do for you, but what together we can do for the freedom of man.
+
+Finally, whether you are citizens of America or citizens of the world, ask of us here the same high standards of strength and sacrifice which we ask of you.
+
+With a good conscience our only sure reward, with history the final judge of our deeds, let us go forth to lead the land we love, asking His blessing and His help, but knowing that here on earth God's work must truly be our own.
+
+---
+Processed by: Node 1
+Source file: audio_samples\jfk_2.wav
+Timestamp: 2025-11-07 14:01:57.616879
+
+
+============================================================
+=== jfk_3_node2.txt ===
+============================================================
+
+And so, my fellow Americans, ask not what your country can do for you, ask what you can do for your country.
+
+My fellow citizens of the world, ask not what America will do for you, but what together we can do for the freedom of man.
+
+Finally, whether you are citizens of America or citizens of the world, ask of us here the same high standards of strength and sacrifice which we ask of you.
+
+With a good conscience our only sure reward, with history the final judge of our deeds, let us go forth to lead the land we love, asking His blessing and His help, but knowing that here on earth God's work must truly be our own.
+
+---
+Processed by: Node 2
+Source file: audio_samples\jfk_3.wav
+Timestamp: 2025-11-07 14:01:58.619618
+
+
+============================================================
+=== jfk_4_node2.txt ===
+============================================================
+
+And so, my fellow Americans, ask not what your country can do for you, ask what you can do for your country.
+
+My fellow citizens of the world, ask not what America will do for you, but what together we can do for the freedom of man.
+
+Finally, whether you are citizens of America or citizens of the world, ask of us here the same high standards of strength and sacrifice which we ask of you.
+
+With a good conscience our only sure reward, with history the final judge of our deeds, let us go forth to lead the land we love, asking His blessing and His help, but knowing that here on earth God's work must truly be our own.
+
+---
+Processed by: Node 2
+Source file: audio_samples\jfk_4.wav
+Timestamp: 2025-11-07 14:01:59.222069
+
+
+============================================================
+=== jfk_5_node2.txt ===
+============================================================
+
+And so, my fellow Americans, ask not what your country can do for you, ask what you can do for your country.
+
+My fellow citizens of the world, ask not what America will do for you, but what together we can do for the freedom of man.
+
+Finally, whether you are citizens of America or citizens of the world, ask of us here the same high standards of strength and sacrifice which we ask of you.
+
+With a good conscience our only sure reward, with history the final judge of our deeds, let us go forth to lead the land we love, asking His blessing and His help, but knowing that here on earth God's work must truly be our own.
+
+---
+Processed by: Node 2
+Source file: audio_samples\jfk_5.wav
+Timestamp: 2025-11-07 14:01:59.824224
+
+
+============================================================
+=== jfk_6_node3.txt ===
+============================================================
+
+And so, my fellow Americans, ask not what your country can do for you, ask what you can do for your country.
+
+My fellow citizens of the world, ask not what America will do for you, but what together we can do for the freedom of man.
+
+Finally, whether you are citizens of America or citizens of the world, ask of us here the same high standards of strength and sacrifice which we ask of you.
+
+With a good conscience our only sure reward, with history the final judge of our deeds, let us go forth to lead the land we love, asking His blessing and His help, but knowing that here on earth God's work must truly be our own.
+
+---
+Processed by: Node 3
+Source file: audio_samples\jfk_6.wav
+Timestamp: 2025-11-07 14:02:00.426705
+
+
+============================================================
+=== jfk_7_node3.txt ===
+============================================================
+
+And so, my fellow Americans, ask not what your country can do for you, ask what you can do for your country.
+
+My fellow citizens of the world, ask not what America will do for you, but what together we can do for the freedom of man.
+
+Finally, whether you are citizens of America or citizens of the world, ask of us here the same high standards of strength and sacrifice which we ask of you.
+
+With a good conscience our only sure reward, with history the final judge of our deeds, let us go forth to lead the land we love, asking His blessing and His help, but knowing that here on earth God's work must truly be our own.
+
+---
+Processed by: Node 3
+Source file: audio_samples\jfk_7.wav
+Timestamp: 2025-11-07 14:02:01.029059
+
+
+============================================================
+=== jfk_8_node4.txt ===
+============================================================
+
+And so, my fellow Americans, ask not what your country can do for you, ask what you can do for your country.
+
+My fellow citizens of the world, ask not what America will do for you, but what together we can do for the freedom of man.
+
+Finally, whether you are citizens of America or citizens of the world, ask of us here the same high standards of strength and sacrifice which we ask of you.
+
+With a good conscience our only sure reward, with history the final judge of our deeds, let us go forth to lead the land we love, asking His blessing and His help, but knowing that here on earth God's work must truly be our own.
+
+---
+Processed by: Node 4
+Source file: audio_samples\jfk_8.wav
+Timestamp: 2025-11-07 14:02:01.931638
+
+
+============================================================
+=== jfk_9_node4.txt ===
+============================================================
+
+And so, my fellow Americans, ask not what your country can do for you, ask what you can do for your country.
+
+My fellow citizens of the world, ask not what America will do for you, but what together we can do for the freedom of man.
+
+Finally, whether you are citizens of America or citizens of the world, ask of us here the same high standards of strength and sacrifice which we ask of you.
+
+With a good conscience our only sure reward, with history the final judge of our deeds, let us go forth to lead the land we love, asking His blessing and His help, but knowing that here on earth God's work must truly be our own.
+
+---
+Processed by: Node 4
+Source file: audio_samples\jfk_9.wav
+Timestamp: 2025-11-07 14:02:02.433172
+
